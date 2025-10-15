@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Website-List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav id="navBar" class="nav-list">
+      <a href="/index.html"><img src="/images/logo-red.png" class="logo" /></a>
+      <ul class="nav-links">
+        <li><a href="/index.html" >Popular Places</a></li>
+        <li><a href="/house.html" class="active">Travel Outside</a></li>
+        <li><a href="/listing.html">Online Packages</a></li>
+      </ul>
+      <a href="#" class="Register-btn">Register Now</a>
+      <i class="fa-solid fa-bars" onclick="togglebtn()"></i>
+    </nav>
+    <div class="house-details">
+        <div class="house-title">
+            <h1>Wenge House</h1>
+           <div class="row">
+              <div>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <i class="fa-regular fa-star"></i>
+                <span>245 Reviews</span>
+              </div>
+              <div>
+                <p>Location: San Francisco, California, United States</p>
+              </div>
+             </div>
+        </div>
+        <div class="gallery">
+          <div class="gallery-img-1"><img src="/images/house-1.png"></div>
+          <div><img src="/images/house-2.png"></div>
+          <div><img src="/images/house-3.png"></div>
+          <div><img src="/images/house-4.png"></div>
+          <div><img src="/images/house-5.png"></div>
+        </div>
+        <div class="smallDetails">
+          <h2>Entire rental unit hosted by Brandon</h2>
+          <p>2 guest &nbsp; &nbsp; 2 beds &nbsp; &nbsp; 1 bathroom</p>
+          <h4>$ 100/day</h4>
+        </div>
+        <hr class="line">
+        <form class="check-form">
+          <div>
+            <label for="in">Check-in</label>
+            <input id="in" type="text" placeholder="Add Date">
+          </div>
+          <div>
+            <label for="out">Check-out</label>
+            <input id="out" type="text" placeholder="Add Date">
+          </div>
+          <div class="guest-field">
+            <label for="guest">Guest</label>
+            <input id="guest" type="text" placeholder="2 guest">
+          </div>
+          <button type="submit">Check Avalibility</button>
+        </form>
+        <ul class="details-list">
+            <li><i class="fa-solid fa-house"></i>Entire Home
+              <span>You will have the entire flat for you.</span>
+            </li>
+            <li><i class="fa-solid fa-paintbrush"></i>Enhanced Clean
+              <span>This host has committed to staybnb's cleaning process</span>
+            </li>
+            <li><i class="fa-solid fa-location-dot"></i>Great Location
+              <span>90% of recent guests gave the location a 5 star rating.</span>
+            </li>
+            <li><i class="fa-solid fa-heart"></i>Great Check-in Experience
+              <span>100% of recent guests gave the check-in process a 5 star rating</span>
+            </li>
+        </ul>
+        <hr class="line">
+        <p class="home-desc">Guest will be allocated on the ground floor according to availability. You get a comfortable Two bedroom apartment has a true city feeling. The price quoted is for two guest, at the guest slot please mark the number of guest to get the exact price for group. The Guests will be allocated ground floor according to availability. You get the comfortable two bedroom apartment that has a true city feeling.</p>
+        <hr class="line">
+        <div class="map">
+          <h3>Location on the Map</h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1011752.26741221!2d79.33223443223906!3d12.869079418601872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1760003686078!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <b>San Francisco, California, United States</b>
+          <p>It's like a home away from home.</p>
+        </div>
+        <hr class="line">
+        <div class="host">
+          <img src="/images/host.png">
+          <div class="about-host">
+            <h2>Hosted by Brandon</h2>
+            <p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            &nbsp; &nbsp;245 reviews &nbsp; &nbsp; Response rate 100% &nbsp; &nbsp; Response time: 60 min
+            </p>
+          </div>
+        </div>
+        <a href="#" class="contact-host">Contact Host</a>
+    </div>
+    <div class="container">
+      <div class="copy-ryt">
+            <a href="https://facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://youtube.com/"  target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://twitter.com/"  target="_blank"><i class="fa-brands fa-twitter"></i></a> 
+            <a href="https://linkedin.com/"  target="_blank"><i class="fa-brands fa-linkedin-in"></i></a> 
+            <a href="https://instagram.com/"  target="_blank"><i class="fa-brands fa-instagram"></i></a> 
+            <hr>
+            <p>Copyright <i class="fa-regular fa-copyright"></i> 2021, Easy Tutorials</p>
+        </div>
+    </div>
+    <script>
+        var navBar = document.getElementById("navBar");
+        function togglebtn() {
+            navBar.classList.toggle("hide");
+        }
+    </script>
+  </body>
+</html>
